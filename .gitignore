@@ -1,0 +1,38 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Tool Suite (STS) / Eclipse
+.settings/
+.project
+.classpath
+.metadata/
+.springBeans
+.sts4-cache/
+
+# Java / IDEs
+*.class
+*.log
+*.ctxt
+.factorypath
+.idea/
+*.iml
+.vscode/
+
+# Arquivos de Sistema
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+
+# Variáveis de ambiente (Segurança)
+.env
+*.properties.local
